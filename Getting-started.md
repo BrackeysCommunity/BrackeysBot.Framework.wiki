@@ -3,7 +3,7 @@ Welcome to BrackeysBot v4!
 v4 is a from-scratch rewrite of BrackeysBot which aims to introduce feature parity [with v3](https://github.com/yiliansource/brackeys-bot). This page should help you get started with running the bot in your own server.
 
 ## About
-This repository contains the core application code - but running it alone will offer no usable functionality. BrackeysBot v4 functions as a single application which loads plugins dynamically, and is essentially implemented as plugin laoder.
+This repository contains the core application code - but running it alone will offer no usable functionality. BrackeysBot v4 functions as a single application which loads plugins dynamically, and is essentially implemented as plugin loader.
 
 ## Plugins
 Currently, there are two plugins available for consumption: [Core](https://github.com/oliverbooth/BrackeysBot.Core) and [Hammer](https://github.com/oliverbooth/Hammer)
