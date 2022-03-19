@@ -20,8 +20,9 @@ The steps to counter this:
 4. Build the Core plugin
 5. Clone [the Hammer plugin repository](https://github.com/oliverbooth/Hammer)
 6. Take the build artifacts `BrackeysBot.API.dll` and `BrackeysBot.Core.API.dll` and add them as manual references to Hammer - removing the existing `PackReference`s from the csproj
-7. Take the build artifacts `BrackeysBot.Core.API.dll` and `Hammer.API.dll`, and place them into the `libraries` directory relative to the bot's startup directory
-8. Take the build artifacts `BrackeysBot.Core.dll` and `Hammer.dll`, and place them into the `plugins` directory relative to the bot's startup directory
+7. Build the Hammer plugin
+8. Take the build artifacts `BrackeysBot.Core.API.dll` and `Hammer.API.dll`, and place them into the `libraries` directory relative to the bot's startup directory
+9. Take the build artifacts `BrackeysBot.Core.dll` and `Hammer.dll`, and place them into the `plugins` directory relative to the bot's startup directory
 
 These steps will be simplified in future when the CI/CD generates pre-built artifacts on release.
 
