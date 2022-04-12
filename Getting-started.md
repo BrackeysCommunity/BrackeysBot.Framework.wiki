@@ -33,7 +33,6 @@ Your folder structure should look like this:
 ├───plugins
 │   │   BrackeysBot.Core.dll
 │   │   Hammer.dll
-│   │   Hawkeye.dll
 │   │   Pencil.dll
 ```
 
